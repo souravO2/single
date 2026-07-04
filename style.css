@@ -1,0 +1,77 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: rgb(5, 5, 43);
+}
+
+main {
+    background-color: rgba(27, 22, 44, 0.4);
+    margin: auto;
+    margin-top: 5rem;
+    width: 30rem;
+    max-width: 30rem;
+    height: 25rem;
+    border: 0px solid rgb(255, 255, 255);
+    border-radius: 1rem;
+    box-shadow: 0 0 .1rem white;
+}
+
+h1 {
+    color: rgb(149, 0, 255);
+    padding-top: 2rem;
+    text-align: center;
+    border: 0 solid black;
+    font-weight: bold;
+
+
+}
+
+/* labels */
+.username,
+.mail,
+.phone {
+    display: block;
+    text-align: left;
+    padding-left: 5rem;
+    color: white;
+    font-weight: 500;
+    padding-bottom: .3rem;
+    padding-top: .8rem;
+}
+
+/* inputs */
+.name,
+.email,
+.tel {
+    display: block;
+    margin: auto;
+    border: 0 solid white;
+    border-radius: .5rem;
+    box-shadow: 0 0 .2rem whitesmoke;
+    width: 20rem;
+    max-width: 20rem;
+    height: 2rem;
+    background-color: rgba(255, 255, 255, .9);
+    padding-left: .5rem;
+    color: white;
+    font-size: medium;
+}
+
+.submit {
+    display: block;
+    margin-left: 20rem;
+    width: 5rem;
+    max-width: 5rem;
+    height: 2rem;
+    background-color: rgb(149, 0, 255);
+    border: 0 solid black;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    box-shadow: 0 0 .5rem black;
+}
